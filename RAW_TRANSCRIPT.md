@@ -1,3 +1,26 @@
+還原檢查點
+We are choosing option 1: TrackMatch.
+One-sentence pitch: For prospective program applicants comparing several tracks, my product turns career stage, background, goals, time, and start timing into one recommendation plus missing prerequisites.
+
+As my chief of staff, please create two files in this project folder:
+
+AGENTS.md: Clear rules for my AI agents (keep the scope simple for a 15-hour first ugly version, never use any real employer/client names or private data, explain changes clearly in simple terms, and verify everything works before finishing).
+PROJECT_LOG.md: Document our chosen product idea (TrackMatch), target user, core job, the MVP scope for our first ugly version, and tonight's goal.
+下午7:33
+Completed 7 steps in 27s
++86
+-0
+Created:
+
+AGENTS.md
+PROJECT_LOG.md
+Verified both files contain the requested scope and documentation.
+已變更 2 個檔案
+
++86
+-0
+下午7:33
+•
 Completed 7 steps in 27s
 +86
 -0
