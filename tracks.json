@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Digital Foundations Sprint",
+    "matchingCareerStage": ["exploring", "early-career"],
+    "backgroundFit": ["new-to-work", "operations"],
+    "goalFit": ["explore-options", "build-portfolio"],
+    "minWeeklyHours": 4,
+    "targetStartWindow": "within-1-month",
+    "prerequisites": [
+      "Comfort using a web browser and managing files.",
+      "A device that can run a modern web browser."
+    ],
+    "nextStepsThisMonth": [
+      "Set aside two short sessions each week for introductory practice.",
+      "Choose one small digital task to complete and save as a sample.",
+      "Review the sample and write down one skill to strengthen next."
+    ],
+    "source": {
+      "label": "Fictional sample track (placeholder source)",
+      "url": "https://example.com/trackmatch/sample-sources/digital-foundations"
+    }
+  },
+  {
+    "name": "Creative Portfolio Lab",
+    "matchingCareerStage": ["early-career", "career-switcher"],
+    "backgroundFit": ["creative", "business"],
+    "goalFit": ["build-portfolio", "switch-career"],
+    "minWeeklyHours": 6,
+    "targetStartWindow": "1-3-months",
+    "prerequisites": [
+      "One project idea or existing work sample to develop.",
+      "Willingness to share work for feedback."
+    ],
+    "nextStepsThisMonth": [
+      "Pick one project that demonstrates the kind of work you want to do.",
+      "Draft a one-paragraph brief describing the audience and purpose.",
+      "Ask a trusted peer for feedback and note one revision to make."
+    ],
+    "source": {
+      "label": "Fictional sample track (placeholder source)",
+      "url": "https://example.com/trackmatch/sample-sources/creative-portfolio"
+    }
+  },
+  {
+    "name": "Applied Data Explorer",
+    "matchingCareerStage": ["career-switcher", "experienced"],
+    "backgroundFit": ["business", "operations", "technology"],
+    "goalFit": ["switch-career", "build-portfolio"],
+    "minWeeklyHours": 8,
+    "targetStartWindow": "1-3-months",
+    "prerequisites": [
+      "Basic comfort with tables, rows, and columns.",
+      "Access to a spreadsheet application."
+    ],
+    "nextStepsThisMonth": [
+      "Find a small public dataset that is clearly licensed for reuse.",
+      "Write three questions you would like the data to answer.",
+      "Make a simple chart and add a sentence explaining what it shows."
+    ],
+    "source": {
+      "label": "Fictional sample track (placeholder source)",
+      "url": "https://example.com/trackmatch/sample-sources/applied-data"
+    }
+  },
+  {
+    "name": "Team Leadership Studio",
+    "matchingCareerStage": ["experienced"],
+    "backgroundFit": ["business", "operations", "technology"],
+    "goalFit": ["lead-team"],
+    "minWeeklyHours": 5,
+    "targetStartWindow": "3-plus-months",
+    "prerequisites": [
+      "An example of coordinating work with other people.",
+      "A current team or project challenge to reflect on."
+    ],
+    "nextStepsThisMonth": [
+      "Describe one recent team challenge without including private details.",
+      "Ask a teammate what communication habit would help the group.",
+      "Try one small change and note what you observe."
+    ],
+    "source": {
+      "label": "Fictional sample track (placeholder source)",
+      "url": "https://example.com/trackmatch/sample-sources/team-leadership"
+    }
+  },
+  {
+    "name": "Small Venture Starter",
+    "matchingCareerStage": ["exploring", "early-career", "career-switcher", "experienced"],
+    "backgroundFit": ["business", "creative", "operations"],
+    "goalFit": ["start-business"],
+    "minWeeklyHours": 3,
+    "targetStartWindow": "flexible",
+    "prerequisites": [
+      "A problem or need you would like to explore.",
+      "Readiness to speak with potential users before building a solution."
+    ],
+    "nextStepsThisMonth": [
+      "Write down one problem you have observed and who experiences it.",
+      "Have two informal conversations to learn how people handle it today.",
+      "Summarize what you heard and list one assumption to test next."
+    ],
+    "source": {
+      "label": "Fictional sample track (placeholder source)",
+      "url": "https://example.com/trackmatch/sample-sources/venture-starter"
+    }
+  }
+]
